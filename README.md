@@ -2,7 +2,7 @@
 
 **Auditor de segurança de permissões e RLS para PostgreSQL, Supabase e Neon, com captura somente de leitura, snapshots comparáveis e bloqueio de regressões em CI/CD.**
 
-> **v0.1.0 — experimental.** Heurísticas de metadados de segurança não equivalem a um teste de autorização real. **Não lê linhas de negócio, não executa funções de usuário, não instala extensões e não altera esquemas ou dados.** O teste de integração configura objetos exclusivamente em um banco PostgreSQL descartável do GitHub Actions.
+> **Experimental.** Consulte a [release atual](https://github.com/felipewatter/pg-security-drift/releases/latest). Heurísticas de metadados de segurança não equivalem a um teste de autorização real. **Não lê linhas de negócio, não executa funções de usuário, não instala extensões e não altera esquemas ou dados.** O teste de integração configura objetos exclusivamente em um banco PostgreSQL descartável do GitHub Actions.
 
 [![Security CI](https://github.com/felipewatter/pg-security-drift/actions/workflows/ci.yml/badge.svg)](https://github.com/felipewatter/pg-security-drift/actions/workflows/ci.yml)
 
