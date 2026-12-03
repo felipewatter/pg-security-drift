@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2] - 2026-12-03
+
+- Synchronize checkout dependency update, documentation and CLI version with package metadata.
+
 ## [0.1.0] — 2026-11-01
 
 - Projeto original de auditoria read-only de PostgreSQL RLS e grants, com CLI Python.

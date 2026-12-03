@@ -12,7 +12,7 @@ from .model import canonical, read_snapshot, write_new
 
 def build_parser():
     parser=argparse.ArgumentParser(prog='pg-security-drift',description='PostgreSQL RLS/grant metadata drift review (read-only)')
-    parser.add_argument('--version',action='version',version='0.1.0')
+    parser.add_argument('--version',action='version',version='0.1.2')
     sub=parser.add_subparsers(dest='command',required=True)
     def scopes(p):
         p.add_argument('--schema',action='append',dest='schemas',default=None,
